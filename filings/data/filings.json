@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-11-27T19:58:32+00:00",
- "newCount": 2,
- "newSummary": "APLD 8-K, WULF SCHEDULE 13G",
+ "generated": "2026-11-28T18:58:16+00:00",
+ "newCount": 0,
+ "newSummary": "",
  "failures": [],
  "companies": [
   {
@@ -31,7 +31,7 @@
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 23
+   "insider30d": 21
   },
   {
    "ticker": "ORCL",
@@ -87,7 +87,7 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 6
+   "insider30d": 5
   },
   {
    "ticker": "GLXY",
