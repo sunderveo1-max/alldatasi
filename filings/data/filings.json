@@ -1,6 +1,6 @@
 {
  "source": "edgar",
- "generated": "2026-11-28T18:58:16+00:00",
+ "generated": "2026-11-29T19:15:16+00:00",
  "newCount": 0,
  "newSummary": "",
  "failures": [],
@@ -52,7 +52,7 @@
    "name": "Nebius Group",
    "group": "neocloud",
    "note": "GPU cloud, foreign filer (6-K)",
-   "insider30d": 6
+   "insider30d": 5
   },
   {
    "ticker": "IREN",
@@ -5285,15 +5285,6 @@
    "desc": "Beneficial ownership report (amendment)",
    "date": "2025-12-01",
    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000101143825000581/xslSCHEDULE_13D_X01/primary_doc.xml",
-   "addedOn": ""
-  },
-  {
-   "id": "0001140361-25-043599",
-   "ticker": "IREN",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-11-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125043599/ef20060170_8k.htm",
    "addedOn": ""
   }
  ]
