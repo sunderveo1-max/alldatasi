@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-11-29T19:15:16+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-01T00:05:41+00:00",
+ "newCount": 2,
+ "newSummary": "CORZ 8-K, HUT 8-K",
  "failures": [],
  "companies": [
   {
@@ -24,7 +24,7 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 4
+   "insider30d": 3
   },
   {
    "ticker": "META",
@@ -45,14 +45,14 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 13
+   "insider30d": 12
   },
   {
    "ticker": "NBIS",
    "name": "Nebius Group",
    "group": "neocloud",
    "note": "GPU cloud, foreign filer (6-K)",
-   "insider30d": 5
+   "insider30d": 4
   },
   {
    "ticker": "IREN",
@@ -66,7 +66,7 @@
    "name": "Applied Digital",
    "group": "neocloud",
    "note": "HPC data centers",
-   "insider30d": 6
+   "insider30d": 8
   },
   {
    "ticker": "CIFR",
@@ -112,6 +112,24 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001104659-26-132818",
+   "ticker": "HUT",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926132818/tm2630556d1_8k.htm",
+   "addedOn": "2026-12-01"
+  },
+  {
+   "id": "0001839341-26-000033",
+   "ticker": "CORZ",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-11-30",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+   "addedOn": "2026-12-01"
+  },
   {
    "id": "0001595888-26-000172",
    "ticker": "WULF",
