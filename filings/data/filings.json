@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-01T00:05:41+00:00",
+ "generated": "2026-12-02T09:02:22+00:00",
  "newCount": 2,
- "newSummary": "CORZ 8-K, HUT 8-K",
+ "newSummary": "IREN 8-K, HUT 8-K",
  "failures": [],
  "companies": [
   {
@@ -10,7 +10,7 @@
    "name": "Microsoft",
    "group": "hyperscaler",
    "note": "Azure",
-   "insider30d": 4
+   "insider30d": 6
   },
   {
    "ticker": "AMZN",
@@ -24,7 +24,7 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 3
+   "insider30d": 9
   },
   {
    "ticker": "META",
@@ -66,7 +66,7 @@
    "name": "Applied Digital",
    "group": "neocloud",
    "note": "HPC data centers",
-   "insider30d": 8
+   "insider30d": 9
   },
   {
    "ticker": "CIFR",
@@ -112,6 +112,24 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001140361-26-046374",
+   "ticker": "IREN",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/ef20086906_8k.htm",
+   "addedOn": "2026-12-02"
+  },
+  {
+   "id": "0001104659-26-133026",
+   "ticker": "HUT",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+   "addedOn": "2026-12-02"
+  },
   {
    "id": "0001104659-26-132818",
    "ticker": "HUT",
@@ -5276,33 +5294,6 @@
    "desc": "Current report",
    "date": "2025-12-02",
    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225025753/form8-k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001140361-25-043803",
-   "ticker": "IREN",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125043803/ny20060080x2_8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001140361-25-043802",
-   "ticker": "IREN",
-   "form": "424B5",
-   "desc": "Prospectus (securities offering)",
-   "date": "2025-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125043802/ny20060080x1_424b5.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001011438-25-000581",
-   "ticker": "CORZ",
-   "form": "SCHEDULE 13D/A",
-   "desc": "Beneficial ownership report (amendment)",
-   "date": "2025-12-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000101143825000581/xslSCHEDULE_13D_X01/primary_doc.xml",
    "addedOn": ""
   }
  ]
