@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-02T09:02:22+00:00",
- "newCount": 2,
- "newSummary": "IREN 8-K, HUT 8-K",
+ "generated": "2026-12-03T13:28:09+00:00",
+ "newCount": 1,
+ "newSummary": "NBIS SCHEDULE 13G",
  "failures": [],
  "companies": [
   {
@@ -24,14 +24,14 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 9
+   "insider30d": 11
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 21
+   "insider30d": 22
   },
   {
    "ticker": "ORCL",
@@ -52,7 +52,7 @@
    "name": "Nebius Group",
    "group": "neocloud",
    "note": "GPU cloud, foreign filer (6-K)",
-   "insider30d": 4
+   "insider30d": 5
   },
   {
    "ticker": "IREN",
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 2
+   "insider30d": 3
   },
   {
    "ticker": "WULF",
@@ -87,14 +87,14 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 5
+   "insider30d": 6
   },
   {
    "ticker": "GLXY",
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 11
+   "insider30d": 10
   },
   {
    "ticker": "HUT",
@@ -112,6 +112,15 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001595888-26-000174",
+   "ticker": "NBIS",
+   "form": "SCHEDULE 13G",
+   "desc": "Beneficial ownership report",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1513845/000159588826000174/xslSCHEDULE_13G_X02/primary_doc.xml",
+   "addedOn": "2026-12-03"
+  },
   {
    "id": "0001140361-26-046374",
    "ticker": "IREN",
@@ -5285,15 +5294,6 @@
    "desc": "Current report",
    "date": "2025-12-03",
    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044095/ny20060080x4_8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001493152-25-025753",
-   "ticker": "APLD",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-02",
-   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225025753/form8-k.htm",
    "addedOn": ""
   }
  ]
