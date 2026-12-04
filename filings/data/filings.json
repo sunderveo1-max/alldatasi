@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-03T13:28:09+00:00",
- "newCount": 1,
- "newSummary": "NBIS SCHEDULE 13G",
+ "generated": "2026-12-04T19:43:43+00:00",
+ "newCount": 0,
+ "newSummary": "",
  "failures": [],
  "companies": [
   {
@@ -17,7 +17,7 @@
    "name": "Amazon",
    "group": "hyperscaler",
    "note": "AWS",
-   "insider30d": 16
+   "insider30d": 17
   },
   {
    "ticker": "GOOGL",
@@ -45,7 +45,7 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 12
+   "insider30d": 13
   },
   {
    "ticker": "NBIS",
@@ -94,7 +94,7 @@
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 10
+   "insider30d": 13
   },
   {
    "ticker": "HUT",
@@ -5285,15 +5285,6 @@
    "desc": "Prospectus (securities offering)",
    "date": "2025-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001140361-25-044095",
-   "ticker": "IREN",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-03",
-   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044095/ny20060080x4_8k.htm",
    "addedOn": ""
   }
  ]
