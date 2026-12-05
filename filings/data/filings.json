@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-04T19:43:43+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-05T19:16:20+00:00",
+ "newCount": 1,
+ "newSummary": "AMZN 8-K",
  "failures": [],
  "companies": [
   {
@@ -17,7 +17,7 @@
    "name": "Amazon",
    "group": "hyperscaler",
    "note": "AWS",
-   "insider30d": 17
+   "insider30d": 16
   },
   {
    "ticker": "GOOGL",
@@ -31,7 +31,7 @@
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 22
+   "insider30d": 20
   },
   {
    "ticker": "ORCL",
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 3
+   "insider30d": 2
   },
   {
    "ticker": "WULF",
@@ -87,7 +87,7 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 6
+   "insider30d": 5
   },
   {
    "ticker": "GLXY",
@@ -112,6 +112,15 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001104659-26-134848",
+   "ticker": "AMZN",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-04",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "addedOn": "2026-12-05"
+  },
   {
    "id": "0001595888-26-000174",
    "ticker": "NBIS",
@@ -5276,15 +5285,6 @@
    "desc": "Shelf registration",
    "date": "2025-12-05",
    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225026369/forms-3.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001140361-25-044381",
-   "ticker": "IREN",
-   "form": "424B5",
-   "desc": "Prospectus (securities offering)",
-   "date": "2025-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125044381/ny20060080x3_424b5.htm",
    "addedOn": ""
   }
  ]
