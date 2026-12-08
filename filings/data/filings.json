@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-06T19:17:20+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-08T00:32:12+00:00",
+ "newCount": 5,
+ "newSummary": "CRWV 424B2, CRWV 424B2, CRWV S-3ASR, APLD 8-K, GLXY SCHEDULE 13G/A",
  "failures": [],
  "companies": [
   {
@@ -31,7 +31,7 @@
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 20
+   "insider30d": 19
   },
   {
    "ticker": "ORCL",
@@ -45,7 +45,7 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 13
+   "insider30d": 12
   },
   {
    "ticker": "NBIS",
@@ -66,7 +66,7 @@
    "name": "Applied Digital",
    "group": "neocloud",
    "note": "HPC data centers",
-   "insider30d": 9
+   "insider30d": 4
   },
   {
    "ticker": "CIFR",
@@ -94,7 +94,7 @@
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 11
+   "insider30d": 12
   },
   {
    "ticker": "HUT",
@@ -112,6 +112,51 @@
   }
  ],
  "filings": [
+  {
+   "id": "0000315066-26-003001",
+   "ticker": "GLXY",
+   "form": "SCHEDULE 13G/A",
+   "desc": "Beneficial ownership report (amendment)",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000031506626003001/xslSCHEDULE_13G_X02/primary_doc.xml",
+   "addedOn": "2026-12-08"
+  },
+  {
+   "id": "0001628280-26-077548",
+   "ticker": "CRWV",
+   "form": "424B2",
+   "desc": "Prospectus (securities offering)",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+   "addedOn": "2026-12-08"
+  },
+  {
+   "id": "0001628280-26-077540",
+   "ticker": "CRWV",
+   "form": "424B2",
+   "desc": "Prospectus (securities offering)",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm",
+   "addedOn": "2026-12-08"
+  },
+  {
+   "id": "0001628280-26-077535",
+   "ticker": "CRWV",
+   "form": "S-3ASR",
+   "desc": "Shelf registration",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077535/coreweave-sx3asr.htm",
+   "addedOn": "2026-12-08"
+  },
+  {
+   "id": "0001493152-26-055548",
+   "ticker": "APLD",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-07",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm",
+   "addedOn": "2026-12-08"
+  },
   {
    "id": "0001104659-26-134848",
    "ticker": "AMZN",
