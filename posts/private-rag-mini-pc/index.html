@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Private RAG Stack on a Mini PC · AllDataSI</title>
+<meta name="description" content="Hybrid search over pgvector and a 12B model on a Ryzen mini PC's built-in graphics: cited answers in about 20 seconds, with nothing leaving the box.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<style>
+article{max-width:700px;margin:0 auto;padding-inline:20px;padding-block:40px 56px}
+article header{display:grid;gap:10px;margin-bottom:28px}
+article h1{font-family:var(--display);font-stretch:78%;font-weight:800;font-size:clamp(32px,5.4vw,48px);line-height:1.02;margin:0;letter-spacing:-.015em}
+.dek{font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--muted);margin:0}
+.byline{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.prose{font-family:var(--serif);font-size:18.5px;line-height:1.65}
+.prose p{margin:0 0 1.05em}
+.prose h2{font-family:var(--display);font-stretch:85%;font-weight:700;font-size:24px;line-height:1.15;margin:1.8em 0 .55em}
+.prose ul{margin:0 0 1.1em;padding-left:1.2em}
+.prose li{margin:0 0 .45em}
+.prose strong{font-weight:600}
+.prose code{font-family:var(--mono);font-size:.82em}
+.facts{margin:1.6em 0;border:1px solid var(--line);border-radius:6px;background:var(--panel);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;overflow:hidden;font-family:var(--body)}
+.facts div{background:var(--panel);padding:12px 14px;display:grid;gap:2px;outline:1px solid var(--line)}
+.facts b{font-family:var(--display);font-stretch:85%;font-weight:700;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.1}
+.facts span{font-size:13px;color:var(--muted);line-height:1.35}
+@media (max-width:520px){.facts{grid-template-columns:1fr}}
+.tablewrap{margin:1.4em 0;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.tablewrap table{width:100%;border-collapse:collapse;font-family:var(--body);font-size:14.5px;line-height:1.45}
+.tablewrap th,.tablewrap td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tablewrap th{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.tablewrap td{font-variant-numeric:tabular-nums}
+.tablewrap tr:last-child td{border-bottom:0}
+.tablecap{font-family:var(--body);font-size:13px;color:var(--muted);margin:-.6em 0 1.4em}
+figure{margin:1.6em 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px}
+figcaption{font-family:var(--body);font-size:13px;color:var(--muted);margin-top:8px}
+.callout{font-family:var(--body);font-size:15px;border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:1.4em 0;color:var(--ink)}
+.sources{font-family:var(--body);font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);margin-top:2.4em;padding-top:1.2em}
+.sources h2{font-family:var(--body);font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 .6em;color:var(--muted)}
+.sources ul{padding-left:1.2em;margin:0}
+.sources li{margin:0 0 .35em}
+.disclaimer{font-family:var(--body);font-size:13px;color:var(--muted);margin-top:1.4em}
+</style>
+</head>
+<body>
+<header class="site-head"><div class="in">
+  <a class="brand" href="../../">AllData<span>SI</span></a>
+  <nav class="site-nav"><a href="../../" aria-current="page">Writing</a><a href="../../filings/">Filings Desk</a></nav>
+</div></header>
+
+<article>
+  <header>
+    <span class="eyebrow">Local LLMs &amp; RAG</span>
+    <h1>A private RAG stack on a mini PC</h1>
+    <p class="dek">Hybrid search over pgvector and a 12-billion-parameter model on a Ryzen mini PC's built-in graphics: cited answers in about 20 seconds, with nothing leaving the box.</p>
+    <span class="byline">December 11, 2026</span>
+  </header>
+
+  <div class="prose">
+    <p>The usual objection to running AI over student records is that it means sending those records to someone else's data centre. I wanted to find out how far the other direction goes: one small computer, one database and an open model, with no question, record or document ever leaving the machine.</p>
+
+    <p>The test bed is <a href="../../ridgeline/">Ridgeline</a>, an assistant that answers a signed-in student's questions about their own progress. It reads their records from synthetic PeopleSoft Campus Solutions and Canvas data and cites the university's policy handbook. It can run on Claude through the Anthropic API, or on a self-hosted model. This post is about the self-hosted path.</p>
+
+    <div class="facts" role="list">
+      <div role="listitem"><b>8 cores</b><span>AMD Ryzen 7 8745HS, Zen 4, 16 threads, up to 4.9 GHz</span></div>
+      <div role="listitem"><b>Radeon 780M</b><span>Built-in graphics running the model, sharing system memory</span></div>
+      <div role="listitem"><b>~20 s</b><span>Full answer from Gemma 4 12B; first words in 5.6–9.5 s</span></div>
+      <div role="listitem"><b>0 bytes</b><span>Questions, records or handbook text sent off the machine in self-hosted mode</span></div>
+    </div>
+
+    <h2>The hardware</h2>
+    <p>The whole stack runs on a mini PC with an AMD Ryzen 7 8745HS. There is no separate graphics card. The model runs on the chip's built-in Radeon 780M graphics, which have no memory of their own and borrow the system's RAM instead.</p>
+    <p>Everything comes up from one Docker Compose file: PostgreSQL 16 with pgvector, a FastAPI web app, and Ollama serving the model. The model is Gemma 4 12B, quantised to 4 bits so it fits comfortably in shared memory.</p>
+
+    <h2>The retrieval</h2>
+    <p>Every answer draws on two sources, and the student can see which of each it used.</p>
+    <ul>
+      <li><strong>The student's own records.</strong> GPA, degree progress, transcript, this term's classes and Canvas scores, assignments, holds and account balance. These come from database functions, not from a vector search, so the numbers are exact.</li>
+      <li><strong>The policy handbook.</strong> 31 sections, searched two ways at once: pgvector embeddings for meaning and PostgreSQL full-text search for exact terms like "academic probation". The two ranked lists are combined with Reciprocal Rank Fusion.</li>
+    </ul>
+    <p>Embeddings are made locally by <code>bge-small-en-v1.5</code>, which is built into the container image. Neither the handbook nor the student's question is sent anywhere to be embedded, even when the cloud model is selected.</p>
+    <p>Answers cite handbook sections, such as <code>[AR-3]</code>, and tapping a citation opens the policy text itself. Under each answer, a "How I answered" panel lists the model, how long it took, every record lookup with its source system, and the handbook sections retrieved.</p>
+    <p>One lesson from smaller models: they are unreliable at deciding when to search. For the self-hosted model, the handbook sections are retrieved before generation and handed to the model, and its "thinking" mode is switched off. Claude searches for itself; the 12B model gets the material up front.</p>
+
+    <h2>How fast it is</h2>
+    <p>I timed two questions for the same student, one run each, in three setups: on the CPU before any tuning, on the CPU after tuning, and on the built-in graphics.</p>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>Question</th><th>CPU, before tuning</th><th>CPU, tuned</th><th>Radeon 780M</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>"How am I doing in my classes this term?"</td><td>141 s</td><td>First words at 26 s, done at 46 s</td><td>First words at 9.5 s, done at 20 s</td></tr>
+          <tr><td>"What happens if my GPA drops below 2.0?"</td><td>73 s</td><td>First words at 18 s, done at 33 s</td><td>First words at 5.6 s, done at 17 s</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tablecap">Gemma 4 12B (Q4) with Ollama on a Ryzen 7 8745HS. For comparison, the same kind of answer from Claude Opus 5.5 took 8.5 seconds.</p>
+
+    <p>The tuning was three changes:</p>
+    <ul>
+      <li>The fixed system prompt and tool definitions are processed once at startup and kept cached, instead of being re-read on every question.</li>
+      <li>Fewer handbook sections go into each prompt.</li>
+      <li>Record lookups are passed to the model as compact JSON.</li>
+    </ul>
+    <p>The answer also streams onto the screen as it's written, so a 20-second answer doesn't mean 20 seconds of staring at a spinner. The student starts reading within ten.</p>
+
+    <h2>Why the graphics help, and where they don't</h2>
+    <p>A model does two different jobs on every question. First it reads the prompt, which can be processed in parallel and suits graphics hardware. Then it writes the answer one token at a time, and each token needs the whole model pulled through memory.</p>
+    <p>On this machine the built-in graphics read prompts about five times faster than the CPU, roughly 150 tokens a second against 30. Writing barely improves, about 14 tokens a second against 11, because the graphics and the CPU share the same memory and writing is limited by how fast that memory is. That is the honest ceiling of a mini PC. A dedicated GPU, or a campus server running vLLM, TGI or NIM, would speed up both.</p>
+    <p class="callout">On integrated graphics, reading the prompt gets five times faster. Writing the answer barely changes, because it is limited by memory speed, not compute.</p>
+
+    <h2>Privacy that doesn't depend on the model</h2>
+    <p>Running locally keeps data on the machine, but it doesn't stop a model from asking for the wrong student's records. Ridgeline handles that in the database, so the same rules apply whichever model is writing:</p>
+    <ul>
+      <li>Every tool takes only an opaque session id. No tool accepts a student ID, so the model can't request someone else's records.</li>
+      <li>The agent's database login can run the student portal functions and can read no tables directly.</li>
+      <li>Nothing runs until the student accepts the privacy notice. Every access is logged by category and time, never by content.</li>
+      <li>Tool output leaves out identifiers, birth dates, addresses, classmates and health details, and conversations are never stored.</li>
+    </ul>
+
+    <figure>
+      <img src="../../ridgeline/img/desktop-8-models.png" width="1280" height="860" loading="lazy" alt="Ridgeline's model picker, offering Claude Opus 5.5 through the Anthropic API or a self-hosted model that runs on university hardware.">
+      <figcaption>The student chooses the model live; the tools, records and privacy rules stay the same. This screenshot predates the Gemma 4 build, so it shows Qwen 2.5 7B as the self-hosted option.</figcaption>
+    </figure>
+
+    <h2>What I took away</h2>
+    <p>A private RAG stack is practical on hardware that fits in a hand. The retrieval half is cheap: PostgreSQL does hybrid search well, and a small embedding model runs comfortably on the CPU. The generation half is where the mini PC shows its limits, and the fixes are mostly about sending the model less: cache what never changes, retrieve fewer sections, and keep tool output compact.</p>
+    <p>For one student at a time, twenty seconds with streaming is usable. For a whole campus, the same code points at a bigger self-hosted endpoint without changes, because the privacy rules sit in the database rather than in the model.</p>
+    <p>You can try the synthetic demo or read the full architecture on the <a href="../../ridgeline/">Ridgeline lab page</a>.</p>
+  </div>
+
+  <section class="sources">
+    <h2>Notes</h2>
+    <ul>
+      <li>All names, grades and records in Ridgeline are synthetic, from a fictional Summit Ridge University. It is shaped like PeopleSoft and Canvas but isn't Oracle or Instructure software or data.</li>
+      <li>Timings are single runs on one machine and will vary with prompt length, model build and drivers.</li>
+      <li>CPU specifications are from AMD's published specs for the Ryzen 7 8745HS.</li>
+    </ul>
+  </section>
+</article>
+
+<footer class="site-foot">
+  <p>© 2026 AllDataSI</p>
+</footer>
+</body>
+</html>
