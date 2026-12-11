@@ -1,0 +1,579 @@
+{
+  "stocks": [
+    {
+      "symbol": "ACLS",
+      "name": "Axcelis Technologies",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "ACMR",
+      "name": "ACM Research",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "ADI",
+      "name": "Analog Devices",
+      "seg": "chips"
+    },
+    {
+      "symbol": "AEHR",
+      "name": "Aehr",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "AIP",
+      "name": "Arteris",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ALAB",
+      "name": "Astera Labs, Inc.",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ALGM",
+      "name": "Allegro MicroSystems",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ALMU",
+      "name": "Aeluma, Inc.",
+      "seg": "chips"
+    },
+    {
+      "symbol": "AMAT",
+      "name": "Applied Materials",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "AMBA",
+      "name": "Ambarella",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "AMBQ",
+      "name": "Ambiq Micro",
+      "seg": "chips"
+    },
+    {
+      "symbol": "AMD",
+      "name": "AMD",
+      "seg": "chips"
+    },
+    {
+      "symbol": "AMKR",
+      "name": "Amkor Technology",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "AOSL",
+      "name": "Alpha & Omega Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ARM",
+      "name": "Arm Holdings plc",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ARRY",
+      "name": "Array Technologies",
+      "seg": "solar"
+    },
+    {
+      "symbol": "ASML",
+      "name": "ASML Holding NV",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "ASX",
+      "name": "ASE Technology",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ASYS",
+      "name": "Amtech Systems",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "ATOM",
+      "name": "Atomera",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "seg": "chips"
+    },
+    {
+      "symbol": "AXTI",
+      "name": "AXT",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "BEEM",
+      "name": "Beam Global",
+      "seg": "solar"
+    },
+    {
+      "symbol": "CAMT",
+      "name": "Camtek",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "CBRS",
+      "name": "Cerebras Systems",
+      "seg": "chips"
+    },
+    {
+      "symbol": "CEVA",
+      "name": "CEVA",
+      "seg": "chips"
+    },
+    {
+      "symbol": "COHU",
+      "name": "Cohu",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "CRDO",
+      "name": "Credo Technology Group",
+      "seg": "chips"
+    },
+    {
+      "symbol": "CRUS",
+      "name": "Cirrus Logic",
+      "seg": "chips"
+    },
+    {
+      "symbol": "CSIQ",
+      "name": "Canadian Solar Inc",
+      "seg": "solar"
+    },
+    {
+      "symbol": "DIOD",
+      "name": "Diodes",
+      "seg": "chips"
+    },
+    {
+      "symbol": "DQ",
+      "name": "Daqo New Energy",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "ENPH",
+      "name": "Enphase Energy",
+      "seg": "solar"
+    },
+    {
+      "symbol": "ENTG",
+      "name": "Entegris",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "FABC",
+      "name": "Fabric.AI",
+      "seg": "chips"
+    },
+    {
+      "symbol": "FORM",
+      "name": "FormFactor",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "FSLR",
+      "name": "First Solar",
+      "seg": "solar"
+    },
+    {
+      "symbol": "FTCI",
+      "name": "FTC Solar",
+      "seg": "solar"
+    },
+    {
+      "symbol": "GCTS",
+      "name": "GCT Semiconductor Holding",
+      "seg": "chips"
+    },
+    {
+      "symbol": "GFS",
+      "name": "GlobalFoundries",
+      "seg": "chips"
+    },
+    {
+      "symbol": "GSIT",
+      "name": "GSI Technology",
+      "seg": "chips"
+    },
+    {
+      "symbol": "HIMX",
+      "name": "Himax",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ICHR",
+      "name": "Ichor Holdings",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "IMOS",
+      "name": "ChipMOS Technologies",
+      "seg": "chips"
+    },
+    {
+      "symbol": "INDI",
+      "name": "indie Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel",
+      "seg": "chips"
+    },
+    {
+      "symbol": "INTT",
+      "name": "inTEST",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "IPGP",
+      "name": "IPG Photonics",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "IPWR",
+      "name": "Ideal Power",
+      "seg": "chips"
+    },
+    {
+      "symbol": "JKS",
+      "name": "Jinko Holdings Limited",
+      "seg": "solar"
+    },
+    {
+      "symbol": "KLAC",
+      "name": "KLA",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "KLIC",
+      "name": "Kulicke & Soffa",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "LAES",
+      "name": "SEALSQ",
+      "seg": "chips"
+    },
+    {
+      "symbol": "LASR",
+      "name": "nLIGHT",
+      "seg": "chips"
+    },
+    {
+      "symbol": "LEDS",
+      "name": "SemiLEDS",
+      "seg": "chips"
+    },
+    {
+      "symbol": "LRCX",
+      "name": "Lam Research Corp",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "LSCC",
+      "name": "Lattice Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MCHP",
+      "name": "Microchip Technology",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MOBX",
+      "name": "Mobix Labs",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MPWR",
+      "name": "Monolithic Power Systems",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MRAM",
+      "name": "Everspin",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MRVL",
+      "name": "Marvell Technology",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MTSI",
+      "name": "MACOM",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MX",
+      "name": "Magnachip Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "MXL",
+      "name": "MaxLinear",
+      "seg": "chips"
+    },
+    {
+      "symbol": "NA",
+      "name": "Nano Labs Ltd",
+      "seg": "chips"
+    },
+    {
+      "symbol": "NANO",
+      "name": "Forge Nano Holdings",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "seg": "chips"
+    },
+    {
+      "symbol": "NVEC",
+      "name": "NVE",
+      "seg": "chips"
+    },
+    {
+      "symbol": "NVMI",
+      "name": "Nova",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "NVTS",
+      "name": "Navitas Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "NXPI",
+      "name": "NXP Semiconductors",
+      "seg": "chips"
+    },
+    {
+      "symbol": "NXT",
+      "name": "Nextpower",
+      "seg": "solar"
+    },
+    {
+      "symbol": "ON",
+      "name": "ON Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ONTO",
+      "name": "Onto Innovation",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "PI",
+      "name": "Impinj",
+      "seg": "chips"
+    },
+    {
+      "symbol": "PLAB",
+      "name": "Photronics",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "PN",
+      "name": "PN Smart Energy",
+      "seg": "solar"
+    },
+    {
+      "symbol": "POET",
+      "name": "POET Technologies",
+      "seg": "chips"
+    },
+    {
+      "symbol": "POWI",
+      "name": "Power Integrations",
+      "seg": "chips"
+    },
+    {
+      "symbol": "PRSO",
+      "name": "Peraso Inc.",
+      "seg": "chips"
+    },
+    {
+      "symbol": "PXLW",
+      "name": "Pixelworks",
+      "seg": "chips"
+    },
+    {
+      "symbol": "QCOM",
+      "name": "Qualcomm",
+      "seg": "chips"
+    },
+    {
+      "symbol": "QUIK",
+      "name": "QuickLogic",
+      "seg": "chips"
+    },
+    {
+      "symbol": "RMBS",
+      "name": "Rambus",
+      "seg": "chips"
+    },
+    {
+      "symbol": "RUN",
+      "name": "Sunrun",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SEDG",
+      "name": "SolarEdge",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SHLS",
+      "name": "Shoals Technologies Group",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SIMO",
+      "name": "Silicon Motion",
+      "seg": "chips"
+    },
+    {
+      "symbol": "SITM",
+      "name": "Sitime",
+      "seg": "chips"
+    },
+    {
+      "symbol": "SLAB",
+      "name": "Silicon Laboratories",
+      "seg": "chips"
+    },
+    {
+      "symbol": "SMTC",
+      "name": "Semtech",
+      "seg": "chips"
+    },
+    {
+      "symbol": "SMXT",
+      "name": "Solarmax Technology",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SNSC",
+      "name": "SunScout Holding",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SPRU",
+      "name": "Spruce Power",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SPWR",
+      "name": "SunPower",
+      "seg": "solar"
+    },
+    {
+      "symbol": "STM",
+      "name": "STMicroelectronics",
+      "seg": "chips"
+    },
+    {
+      "symbol": "SUNE",
+      "name": "SUNation Energy",
+      "seg": "solar"
+    },
+    {
+      "symbol": "SWKS",
+      "name": "Skyworks",
+      "seg": "chips"
+    },
+    {
+      "symbol": "SYNA",
+      "name": "Synaptics",
+      "seg": "chips"
+    },
+    {
+      "symbol": "TER",
+      "name": "Teradyne",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "TOYO",
+      "name": "TOYO",
+      "seg": "solar"
+    },
+    {
+      "symbol": "TRT",
+      "name": "Trio-Tech International",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "TSEM",
+      "name": "Tower Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing",
+      "seg": "chips"
+    },
+    {
+      "symbol": "TXN",
+      "name": "Texas Instruments",
+      "seg": "chips"
+    },
+    {
+      "symbol": "TYGO",
+      "name": "Tigo Energy",
+      "seg": "solar"
+    },
+    {
+      "symbol": "UCTT",
+      "name": "Ultra Clean",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "UMC",
+      "name": "United Microelectronics",
+      "seg": "chips"
+    },
+    {
+      "symbol": "VECO",
+      "name": "Veeco",
+      "seg": "equipment"
+    },
+    {
+      "symbol": "VLN",
+      "name": "Valens Semiconductor",
+      "seg": "chips"
+    },
+    {
+      "symbol": "VSH",
+      "name": "Vishay",
+      "seg": "chips"
+    },
+    {
+      "symbol": "WOLF",
+      "name": "Wolfspeed",
+      "seg": "chips"
+    },
+    {
+      "symbol": "ZEO",
+      "name": "Zeo Energy Corporation",
+      "seg": "solar"
+    }
+  ]
+}
