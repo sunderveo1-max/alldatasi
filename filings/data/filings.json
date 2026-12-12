@@ -1,6 +1,6 @@
 {
  "source": "edgar",
- "generated": "2026-12-11T04:25:39+00:00",
+ "generated": "2026-12-12T04:13:13+00:00",
  "newCount": 0,
  "newSummary": "",
  "failures": [],
@@ -10,7 +10,7 @@
    "name": "Microsoft",
    "group": "hyperscaler",
    "note": "Azure",
-   "insider30d": 16
+   "insider30d": 27
   },
   {
    "ticker": "AMZN",
@@ -66,7 +66,7 @@
    "name": "Applied Digital",
    "group": "neocloud",
    "note": "HPC data centers",
-   "insider30d": 4
+   "insider30d": 6
   },
   {
    "ticker": "CIFR",
@@ -5276,33 +5276,6 @@
    "desc": "Current report",
    "date": "2025-12-12",
    "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025056768/meta-20251205.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001193125-25-315925",
-   "ticker": "ORCL",
-   "form": "10-Q",
-   "desc": "Quarterly report",
-   "date": "2025-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312525315925/orcl-20251130.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001859392-25-000088",
-   "ticker": "GLXY",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939225000088/glxy-20251211.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001769628-25-000105",
-   "ticker": "CRWV",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-11",
-   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962825000105/crwv-20251208.htm",
    "addedOn": ""
   }
  ]
