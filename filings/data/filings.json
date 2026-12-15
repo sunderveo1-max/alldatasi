@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-14T02:28:58+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-15T08:40:43+00:00",
+ "newCount": 4,
+ "newSummary": "ORCL 8-K, CRWV 8-K, APLD 8-K, WULF 8-K",
  "failures": [],
  "companies": [
   {
@@ -112,6 +112,42 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001628280-26-078720",
+   "ticker": "WULF",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/wulf-20261214.htm",
+   "addedOn": "2026-12-15"
+  },
+  {
+   "id": "0001193125-26-495937",
+   "ticker": "ORCL",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+   "addedOn": "2026-12-15"
+  },
+  {
+   "id": "0001769628-26-000496",
+   "ticker": "CRWV",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+   "addedOn": "2026-12-15"
+  },
+  {
+   "id": "0001493152-26-056589",
+   "ticker": "APLD",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/form8-k.htm",
+   "addedOn": "2026-12-15"
+  },
   {
    "id": "0001193125-26-492053",
    "ticker": "MSFT",
