@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-15T08:40:43+00:00",
- "newCount": 4,
- "newSummary": "ORCL 8-K, CRWV 8-K, APLD 8-K, WULF 8-K",
+ "generated": "2026-12-16T05:02:43+00:00",
+ "newCount": 2,
+ "newSummary": "ORCL 10-Q, GLXY 8-K",
  "failures": [],
  "companies": [
   {
@@ -10,7 +10,7 @@
    "name": "Microsoft",
    "group": "hyperscaler",
    "note": "Azure",
-   "insider30d": 26
+   "insider30d": 28
   },
   {
    "ticker": "AMZN",
@@ -45,7 +45,7 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 9
+   "insider30d": 12
   },
   {
    "ticker": "NBIS",
@@ -112,6 +112,24 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001193125-26-497485",
+   "ticker": "ORCL",
+   "form": "10-Q",
+   "desc": "Quarterly report",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+   "addedOn": "2026-12-16"
+  },
+  {
+   "id": "0001859392-26-000119",
+   "ticker": "GLXY",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000119/glxy-20261215.htm",
+   "addedOn": "2026-12-16"
+  },
   {
    "id": "0001628280-26-078720",
    "ticker": "WULF",
