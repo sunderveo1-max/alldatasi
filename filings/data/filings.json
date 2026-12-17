@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-16T20:18:23+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-17T17:13:35+00:00",
+ "newCount": 1,
+ "newSummary": "WULF 8-K",
  "failures": [],
  "companies": [
   {
@@ -10,28 +10,28 @@
    "name": "Microsoft",
    "group": "hyperscaler",
    "note": "Azure",
-   "insider30d": 28
+   "insider30d": 27
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
    "group": "hyperscaler",
    "note": "AWS",
-   "insider30d": 15
+   "insider30d": 14
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 11
+   "insider30d": 20
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 18
+   "insider30d": 19
   },
   {
    "ticker": "ORCL",
@@ -87,7 +87,7 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 4
+   "insider30d": 7
   },
   {
    "ticker": "GLXY",
@@ -112,6 +112,15 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001628280-26-079803",
+   "ticker": "WULF",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm",
+   "addedOn": "2026-12-17"
+  },
   {
    "id": "0001193125-26-497485",
    "ticker": "ORCL",
@@ -217,7 +226,7 @@
    "form": "424B2",
    "desc": "Prospectus (securities offering)",
    "date": "2026-12-07",
-   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/crwvex127exfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
    "addedOn": "2026-12-08"
   },
   {
@@ -235,7 +244,7 @@
    "form": "S-3ASR",
    "desc": "Shelf registration",
    "date": "2026-12-07",
-   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077535/crwvexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077535/coreweave-sx3asr.htm",
    "addedOn": "2026-12-08"
   },
   {
@@ -613,7 +622,7 @@
    "form": "424B5",
    "desc": "Prospectus (securities offering)",
    "date": "2026-11-06",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450754/d44678dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526450754/d44678d424b5.htm",
    "addedOn": "2026-11-06"
   },
   {
@@ -667,7 +676,7 @@
    "form": "424B5",
    "desc": "Prospectus (securities offering)",
    "date": "2026-11-05",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526448015/d135326dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526448015/d135326d424b5.htm",
    "addedOn": "2026-11-05"
   },
   {
@@ -973,7 +982,7 @@
    "form": "424B5",
    "desc": "Prospectus (securities offering)",
    "date": "2026-10-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436410/d94886dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436410/d94886d424b5.htm",
    "addedOn": "2026-10-29"
   },
   {
@@ -982,7 +991,7 @@
    "form": "424B5",
    "desc": "Prospectus (securities offering)",
    "date": "2026-10-28",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436405/d133631dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526436405/d133631d424b5.htm",
    "addedOn": "2026-10-29"
   },
   {
@@ -1045,7 +1054,7 @@
    "form": "S-3ASR",
    "desc": "Shelf registration",
    "date": "2026-10-26",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431009/d127909dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526431009/d127909ds3asr.htm",
    "addedOn": "2026-10-26"
   },
   {
@@ -1360,7 +1369,7 @@
    "form": "424B5",
    "desc": "Prospectus (securities offering)",
    "date": "2026-09-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026062362/crwvfilingfees091526.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026062362/coreweave-424b5.htm",
    "addedOn": ""
   },
   {
@@ -2557,7 +2566,7 @@
    "form": "S-3ASR",
    "desc": "Shelf registration",
    "date": "2026-06-05",
-   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026041300/crwvs3asrfilingfees060526.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026041300/crwv-formsx3asr.htm",
    "addedOn": ""
   },
   {
@@ -3277,7 +3286,7 @@
    "form": "424B2",
    "desc": "Prospectus (securities offering)",
    "date": "2026-05-01",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526201738/d109954d424b2.htm",
    "addedOn": ""
   },
   {
@@ -3331,7 +3340,7 @@
    "form": "S-3ASR",
    "desc": "Shelf registration",
    "date": "2026-04-30",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526194008/d102985dexfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312526194008/d102985ds3asr.htm",
    "addedOn": ""
   },
   {
@@ -3646,7 +3655,7 @@
    "form": "424B5",
    "desc": "Prospectus (securities offering)",
    "date": "2026-04-16",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926044031/tm2611661d8_ex-filingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926044031/tm2611661-8_424b5.htm",
    "addedOn": ""
   },
   {
@@ -3745,7 +3754,7 @@
    "form": "S-3ASR",
    "desc": "Shelf registration",
    "date": "2026-04-14",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926043178/tm2611661d1_ex-filingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465926043178/tm2611661-1_s3asr.htm",
    "addedOn": ""
   },
   {
