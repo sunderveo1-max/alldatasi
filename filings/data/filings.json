@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-17T17:13:35+00:00",
+ "generated": "2026-12-18T16:47:04+00:00",
  "newCount": 1,
- "newSummary": "WULF 8-K",
+ "newSummary": "CORZ 8-K",
  "failures": [],
  "companies": [
   {
@@ -17,21 +17,21 @@
    "name": "Amazon",
    "group": "hyperscaler",
    "note": "AWS",
-   "insider30d": 14
+   "insider30d": 8
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 20
+   "insider30d": 22
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 19
+   "insider30d": 7
   },
   {
    "ticker": "ORCL",
@@ -52,7 +52,7 @@
    "name": "Nebius Group",
    "group": "neocloud",
    "note": "GPU cloud, foreign filer (6-K)",
-   "insider30d": 4
+   "insider30d": 3
   },
   {
    "ticker": "IREN",
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 3
+   "insider30d": 7
   },
   {
    "ticker": "WULF",
@@ -94,7 +94,7 @@
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 12
+   "insider30d": 11
   },
   {
    "ticker": "HUT",
@@ -112,6 +112,15 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001839341-26-000035",
+   "ticker": "CORZ",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000035/core-20261216.htm",
+   "addedOn": "2026-12-18"
+  },
   {
    "id": "0001628280-26-079803",
    "ticker": "WULF",
@@ -5321,15 +5330,6 @@
    "desc": "Beneficial ownership report (amendment)",
    "date": "2025-12-18",
    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000101143825000598/xslSCHEDULE_13D_X01/primary_doc.xml",
-   "addedOn": ""
-  },
-  {
-   "id": "0001104659-25-122052",
-   "ticker": "HUT",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-17",
-   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465925122052/hut-20251217x8k.htm",
    "addedOn": ""
   }
  ]
