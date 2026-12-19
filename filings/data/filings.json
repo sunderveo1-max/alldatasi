@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-18T16:47:04+00:00",
- "newCount": 1,
- "newSummary": "CORZ 8-K",
+ "generated": "2026-12-19T15:54:54+00:00",
+ "newCount": 0,
+ "newSummary": "",
  "failures": [],
  "companies": [
   {
@@ -45,7 +45,7 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 12
+   "insider30d": 16
   },
   {
    "ticker": "NBIS",
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 7
+   "insider30d": 6
   },
   {
    "ticker": "WULF",
@@ -87,7 +87,7 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 7
+   "insider30d": 6
   },
   {
    "ticker": "GLXY",
@@ -5294,42 +5294,6 @@
    "desc": "Prospectus (securities offering)",
    "date": "2025-12-19",
    "url": "https://www.sec.gov/Archives/edgar/data/1859392/000162828025058094/galaxydigitalinc-resale424b.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001104659-25-122616",
-   "ticker": "WULF",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925122616/tm2533501d2_8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001104659-25-122387",
-   "ticker": "WULF",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925122387/tm2533871d1_8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001104659-25-122293",
-   "ticker": "WULF",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925122293/tm2533501d1_8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001011438-25-000598",
-   "ticker": "CORZ",
-   "form": "SCHEDULE 13D/A",
-   "desc": "Beneficial ownership report (amendment)",
-   "date": "2025-12-18",
-   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000101143825000598/xslSCHEDULE_13D_X01/primary_doc.xml",
    "addedOn": ""
   }
  ]
