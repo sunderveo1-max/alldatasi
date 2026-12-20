@@ -1,6 +1,6 @@
 {
  "source": "edgar",
- "generated": "2026-12-19T15:54:54+00:00",
+ "generated": "2026-12-20T16:10:15+00:00",
  "newCount": 0,
  "newSummary": "",
  "failures": [],
@@ -31,7 +31,7 @@
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 7
+   "insider30d": 4
   },
   {
    "ticker": "ORCL",
@@ -5276,24 +5276,6 @@
    "desc": "Current report",
    "date": "2025-12-22",
    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225028791/form8-k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001628280-25-058337",
-   "ticker": "META",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-19",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828025058337/meta-20251219.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001628280-25-058094",
-   "ticker": "GLXY",
-   "form": "424B3",
-   "desc": "Prospectus (securities offering)",
-   "date": "2025-12-19",
-   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000162828025058094/galaxydigitalinc-resale424b.htm",
    "addedOn": ""
   }
  ]
