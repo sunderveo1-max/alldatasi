@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-20T16:10:15+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-21T20:15:50+00:00",
+ "newCount": 1,
+ "newSummary": "CORZ 8-K",
  "failures": [],
  "companies": [
   {
@@ -17,7 +17,7 @@
    "name": "Amazon",
    "group": "hyperscaler",
    "note": "AWS",
-   "insider30d": 8
+   "insider30d": 7
   },
   {
    "ticker": "GOOGL",
@@ -38,7 +38,7 @@
    "name": "Oracle",
    "group": "hyperscaler",
    "note": "OCI",
-   "insider30d": 2
+   "insider30d": 1
   },
   {
    "ticker": "CRWV",
@@ -52,7 +52,7 @@
    "name": "Nebius Group",
    "group": "neocloud",
    "note": "GPU cloud, foreign filer (6-K)",
-   "insider30d": 3
+   "insider30d": 2
   },
   {
    "ticker": "IREN",
@@ -66,7 +66,7 @@
    "name": "Applied Digital",
    "group": "neocloud",
    "note": "HPC data centers",
-   "insider30d": 6
+   "insider30d": 5
   },
   {
    "ticker": "CIFR",
@@ -94,7 +94,7 @@
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 11
+   "insider30d": 8
   },
   {
    "ticker": "HUT",
@@ -112,6 +112,15 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001839341-26-000037",
+   "ticker": "CORZ",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
+   "addedOn": "2026-12-21"
+  },
   {
    "id": "0001839341-26-000035",
    "ticker": "CORZ",
