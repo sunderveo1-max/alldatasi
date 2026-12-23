@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-22T17:58:51+00:00",
- "newCount": 1,
- "newSummary": "GLXY 8-K",
+ "generated": "2026-12-23T17:54:55+00:00",
+ "newCount": 0,
+ "newSummary": "",
  "failures": [],
  "companies": [
   {
@@ -80,7 +80,7 @@
    "name": "TeraWulf",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 1
+   "insider30d": 2
   },
   {
    "ticker": "CORZ",
@@ -3088,7 +3088,7 @@
    "form": "S-3ASR",
    "desc": "Shelf registration",
    "date": "2026-05-08",
-   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000162828026032988/glxy_exfilingfeesasr.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000162828026032988/galaxy-sx3asr.htm",
    "addedOn": ""
   },
   {
@@ -3097,7 +3097,7 @@
    "form": "S-3",
    "desc": "Shelf registration",
    "date": "2026-05-08",
-   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000162828026032968/glxy_exfilingfees.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1859392/000162828026032968/galaxy-resalesx3.htm",
    "addedOn": ""
   },
   {
@@ -5285,15 +5285,6 @@
    "desc": "Current report",
    "date": "2025-12-29",
    "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225029408/form8-k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001493152-25-028791",
-   "ticker": "APLD",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-22",
-   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225028791/form8-k.htm",
    "addedOn": ""
   }
  ]
