@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-23T17:54:55+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-24T17:46:30+00:00",
+ "newCount": 1,
+ "newSummary": "CORZ SCHEDULE 13G",
  "failures": [],
  "companies": [
   {
@@ -24,14 +24,14 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 22
+   "insider30d": 21
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 4
+   "insider30d": 5
   },
   {
    "ticker": "ORCL",
@@ -45,7 +45,7 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 16
+   "insider30d": 17
   },
   {
    "ticker": "NBIS",
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 6
+   "insider30d": 9
   },
   {
    "ticker": "WULF",
@@ -87,7 +87,7 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 6
+   "insider30d": 7
   },
   {
    "ticker": "GLXY",
@@ -112,6 +112,15 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001595888-26-000180",
+   "ticker": "CORZ",
+   "form": "SCHEDULE 13G",
+   "desc": "Beneficial ownership report",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1839341/000159588826000180/xslSCHEDULE_13G_X02/primary_doc.xml",
+   "addedOn": "2026-12-24"
+  },
   {
    "id": "0001859392-26-000122",
    "ticker": "GLXY",
