@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-24T17:46:30+00:00",
- "newCount": 1,
- "newSummary": "CORZ SCHEDULE 13G",
+ "generated": "2026-12-25T17:47:58+00:00",
+ "newCount": 0,
+ "newSummary": "",
  "failures": [],
  "companies": [
   {
@@ -17,7 +17,7 @@
    "name": "Amazon",
    "group": "hyperscaler",
    "note": "AWS",
-   "insider30d": 7
+   "insider30d": 1
   },
   {
    "ticker": "GOOGL",
@@ -45,7 +45,7 @@
    "name": "CoreWeave",
    "group": "neocloud",
    "note": "GPU cloud",
-   "insider30d": 17
+   "insider30d": 9
   },
   {
    "ticker": "NBIS",
