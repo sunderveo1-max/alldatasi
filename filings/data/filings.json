@@ -1,6 +1,6 @@
 {
  "source": "edgar",
- "generated": "2026-12-25T17:47:58+00:00",
+ "generated": "2026-12-26T16:51:53+00:00",
  "newCount": 0,
  "newSummary": "",
  "failures": [],
@@ -31,7 +31,7 @@
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 5
+   "insider30d": 4
   },
   {
    "ticker": "ORCL",
@@ -87,14 +87,14 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 7
+   "insider30d": 6
   },
   {
    "ticker": "GLXY",
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 8
+   "insider30d": 5
   },
   {
    "ticker": "HUT",
