@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-28T21:30:55+00:00",
- "newCount": 0,
- "newSummary": "",
+ "generated": "2026-12-29T18:51:09+00:00",
+ "newCount": 2,
+ "newSummary": "GOOGL 8-K, WULF 8-K",
  "failures": [],
  "companies": [
   {
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 9
+   "insider30d": 10
   },
   {
    "ticker": "WULF",
@@ -112,6 +112,24 @@
   }
  ],
  "filings": [
+  {
+   "id": "0001652044-26-000091",
+   "ticker": "GOOGL",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+   "addedOn": "2026-12-29"
+  },
+  {
+   "id": "0001628280-26-081321",
+   "ticker": "WULF",
+   "form": "8-K",
+   "desc": "Current report",
+   "date": "2026-12-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm",
+   "addedOn": "2026-12-29"
+  },
   {
    "id": "0001595888-26-000180",
    "ticker": "CORZ",
