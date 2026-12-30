@@ -1,8 +1,8 @@
 {
  "source": "edgar",
- "generated": "2026-12-29T18:51:09+00:00",
- "newCount": 2,
- "newSummary": "GOOGL 8-K, WULF 8-K",
+ "generated": "2026-12-30T18:28:14+00:00",
+ "newCount": 0,
+ "newSummary": "",
  "failures": [],
  "companies": [
   {
@@ -24,7 +24,7 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 21
+   "insider30d": 27
   },
   {
    "ticker": "META",
@@ -80,7 +80,7 @@
    "name": "TeraWulf",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 2
+   "insider30d": 3
   },
   {
    "ticker": "CORZ",
@@ -94,7 +94,7 @@
    "name": "Galaxy Digital",
    "group": "neocloud",
    "note": "Helios AI campus",
-   "insider30d": 5
+   "insider30d": 6
   },
   {
    "ticker": "HUT",
@@ -5294,24 +5294,6 @@
    "desc": "Current report",
    "date": "2025-12-31",
    "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465925125613/hut-20251222x8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001104659-25-124839",
-   "ticker": "WULF",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1083301/000110465925124839/tm2534384d1_8k.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001493152-25-029408",
-   "ticker": "APLD",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-29",
-   "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315225029408/form8-k.htm",
    "addedOn": ""
   }
  ]
