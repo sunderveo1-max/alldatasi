@@ -1,6 +1,6 @@
 {
  "source": "edgar",
- "generated": "2026-12-31T18:47:53+00:00",
+ "generated": "2027-01-01T18:52:30+00:00",
  "newCount": 0,
  "newSummary": "",
  "failures": [],
@@ -10,7 +10,7 @@
    "name": "Microsoft",
    "group": "hyperscaler",
    "note": "Azure",
-   "insider30d": 27
+   "insider30d": 25
   },
   {
    "ticker": "AMZN",
@@ -24,7 +24,7 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 21
+   "insider30d": 22
   },
   {
    "ticker": "META",
@@ -66,7 +66,7 @@
    "name": "Applied Digital",
    "group": "neocloud",
    "note": "HPC data centers",
-   "insider30d": 3
+   "insider30d": 2
   },
   {
    "ticker": "CIFR",
@@ -5285,15 +5285,6 @@
    "desc": "Current report",
    "date": "2026-01-02",
    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000003/crwv-20251231.htm",
-   "addedOn": ""
-  },
-  {
-   "id": "0001104659-25-125613",
-   "ticker": "HUT",
-   "form": "8-K",
-   "desc": "Current report",
-   "date": "2025-12-31",
-   "url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465925125613/hut-20251222x8k.htm",
    "addedOn": ""
   }
  ]
