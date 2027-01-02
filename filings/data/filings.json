@@ -1,6 +1,6 @@
 {
  "source": "edgar",
- "generated": "2027-01-01T18:52:30+00:00",
+ "generated": "2027-01-02T17:25:30+00:00",
  "newCount": 0,
  "newSummary": "",
  "failures": [],
@@ -24,14 +24,14 @@
    "name": "Alphabet",
    "group": "hyperscaler",
    "note": "Google Cloud",
-   "insider30d": 22
+   "insider30d": 20
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "group": "hyperscaler",
    "note": "AI capex",
-   "insider30d": 5
+   "insider30d": 4
   },
   {
    "ticker": "ORCL",
@@ -73,7 +73,7 @@
    "name": "Cipher Mining",
    "group": "neocloud",
    "note": "HPC hosting",
-   "insider30d": 10
+   "insider30d": 9
   },
   {
    "ticker": "WULF",
@@ -87,7 +87,7 @@
    "name": "Core Scientific",
    "group": "neocloud",
    "note": "HPC colocation",
-   "insider30d": 7
+   "insider30d": 6
   },
   {
    "ticker": "GLXY",
